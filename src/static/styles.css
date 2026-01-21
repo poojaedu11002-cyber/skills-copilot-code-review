@@ -73,6 +73,24 @@ header h2 {
   font-size: 1.2rem;
 }
 
+/* Announcement Banner */
+.announcement-banner {
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: block;
+  font-size: 0.95rem;
+}
+
+.announcement-banner.hidden {
+  display: none;
+}
+
 main {
   display: flex;
   flex-wrap: wrap;
